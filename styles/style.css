@@ -1,0 +1,9 @@
+:root {
+    --cell-color: #010001;
+    --cell-bg: #EEEEEE;
+}
+
+.cell {
+    color: var(--cell-color);
+    background: var(--cell-bg);
+}

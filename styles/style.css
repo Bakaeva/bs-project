@@ -1,9 +1,60 @@
 :root {
-    --cell-color: #010001;
-    --cell-bg: #EEEEEE;
+    --bs-body-color: #FFFFFF;
+
+    --logo-bg: #B2E7FA;
+    --logo-color: #0070C0;
+    --top-nav-bg: #1AB8F2;
+    --social-bg: #66D0F6;
+    --hero-bg: #B2E7CA;
+    --hero-color: #00B050;
+    --action-bg: #66D096;
+    --left-bg: #FFECB2;
+    --left-color: #FFC61A;
+    --ad-bg: #00B050;
+    --article-bg: #FFC61A;
+    --right-bg: #FFD966;
+    --footer-bg: #0070C0;
 }
 
-.cell {
-    color: var(--cell-color);
-    background: var(--cell-bg);
+.logo {
+    background: var(--logo-bg);
+    color: var(--logo-color);
+}
+
+.top-nav {
+    background: var(--top-nav-bg);
+}
+
+.social {
+    background: var(--social-bg);
+}
+
+.hero {
+    background: var(--hero-bg);
+    color: var(--hero-color);
+}
+
+.action {
+    background: var(--action-bg);
+}
+
+.left {
+    background: var(--left-bg);
+    color: var(--left-color);
+}
+
+.ad {
+    background: var(--ad-bg);
+}
+
+.article {
+    background: var(--article-bg);
+}
+
+.right {
+    background: var(--right-bg);
+}
+
+.footer {
+    background: var(--footer-bg);
 }
